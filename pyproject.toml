@@ -3,6 +3,7 @@ name = "agent-job-scheduler"
 version = "0.1.0"
 description = "Local admission-control scheduler so multiple coding agents can share one machine without corrupting each other's runs."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "typer>=0.15",
